@@ -6,3 +6,552 @@
       trainer: ["Sára", "Odilia", "Martijn", "Jelco"]
       training: 
         core: "Nieuwjaarsloop"
+- date: 2027-01-07
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Ingrid"]
+      warmup: true
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Henry"]
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Jelco", "Wilbert"]
+- date: 2027-01-09
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Coen"]
+- date: 2027-01-12
+  day: Dinsdag
+  trainings:
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Corrine"]
+    - group: "2"
+      training:
+        core: ""
+      trainer: ["Raymond"]
+    - group: "3"
+      training:
+        core: ""
+      trainer: ["Maurice"]
+    - group: "4"
+      training:
+        core: ""
+      trainer: ["Niels"]
+    - group: "5"
+      training:
+        core: ""
+      trainer: ["Odilia"]
+      warmup: true
+- date: 2027-01-14
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Bram"]
+      warmup: true
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Maurice"]
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Jelco", "Klaas"]
+- date: 2027-01-16
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Jan"]
+- date: 2027-01-19
+  day: Dinsdag
+  trainings:
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Corrine"]
+    - group: "2"
+      training:
+        core: ""
+      trainer: ["Bram"]
+    - group: "3"
+      training:
+        core: ""
+      trainer: ["Peter"]
+      warmup: true
+    - group: "4"
+      training:
+        core: ""
+      trainer: ["Tanno"]
+    - group: "5"
+      training:
+        core: ""
+      trainer: ["Wilbert"]
+- date: 2027-01-21
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Henry"]
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Raymond"]
+      warmup: true
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Sára", "Jelco"]
+- date: 2027-01-23
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Lies"]
+- date: 2027-01-26
+  day: Dinsdag
+  trainings:
+    - group: "uit"
+      training:
+        core: "uit-training"
+      trainer: ["Maurice", "Paula"]
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Bram"]
+    - group: "2 + 3"
+      training:
+        core: ""
+      trainer: ["Peter"]
+    - group: "4 + 5"
+      training:
+        core: ""
+      trainer: ["Niels"]
+      warmup: true
+- date: 2027-01-28
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["??"]
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Raymond"]
+      warmup: true
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Jason", "Jelco"]
+- date: 2027-01-30
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Coen"]
+- date: 2027-02-02
+  day: Dinsdag
+  trainings:
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Jan"]
+      warmup: true
+    - group: "2"
+      training:
+        core: ""
+      trainer: ["Corrine"]
+    - group: "3"
+      training:
+        core: ""
+      trainer: ["Carina"]
+    - group: "4"
+      training:
+        core: ""
+      trainer: ["Tanno"]
+    - group: "5"
+      training:
+        core: ""
+      trainer: ["Niels"]
+- date: 2027-02-04
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Ingrid"]
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Henry"]
+      warmup: true
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Klaas", "Martijn"]
+- date: 2027-02-06
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Kees"]
+- date: 2027-02-09
+  day: Dinsdag
+  trainings:
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Jan"]
+    - group: "2"
+      training:
+        core: ""
+      trainer: ["Jason"]
+      warmup: true
+    - group: "3"
+      training:
+        core: ""
+      trainer: ["Carina"]
+    - group: "4"
+      training:
+        core: ""
+      trainer: ["Sára"]
+    - group: "5"
+      training:
+        core: ""
+      trainer: ["Odilia"]
+- date: 2027-02-11
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Ingrid"]
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Maurice"]
+      warmup: true
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Jelco", "Martijn"]
+- date: 2027-02-13
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Peter"]
+- date: 2027-02-16
+  day: Dinsdag
+  trainings:
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Bram"]
+    - group: "2"
+      training:
+        core: ""
+      trainer: ["Corrine"]
+      warmup: true
+    - group: "3"
+      training:
+        core: ""
+      trainer: ["Carina"]
+    - group: "4"
+      training:
+        core: ""
+      trainer: ["Tanno"]
+    - group: "5"
+      training:
+        core: ""
+      trainer: ["Niels"]
+- date: 2027-02-18
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Ingrid"]
+      warmup: true
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Raymond"]
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Jason", "Martijn"]
+- date: 2027-02-20
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Lies"]
+- date: 2027-02-23
+  day: Dinsdag
+  trainings:
+    - group: "uit"
+      training:
+        core: "uit-training"
+      trainer: ["Bram", "Maurice"]
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Jan"]
+    - group: "2 + 3"
+      training:
+        core: ""
+      trainer: ["Corrine"]
+    - group: "4 + 5"
+      training:
+        core: ""
+      trainer: ["Wilbert"]
+      warmup: true
+- date: 2027-02-25
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Bram"]
+      warmup: true
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Raymond"]
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Klaas", "Martijn"]
+- date: 2027-02-27
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Kees"]
+- date: 2027-03-02
+  day: Dinsdag
+  trainings:
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Jan"]
+    - group: "2"
+      training:
+        core: ""
+      trainer: ["Jason"]
+    - group: "3"
+      training:
+        core: ""
+      trainer: ["Carina"]
+    - group: "4"
+      training:
+        core: ""
+      trainer: ["Sára"]
+      warmup: true
+    - group: "5"
+      training:
+        core: ""
+      trainer: ["Odilia"]
+- date: 2027-03-04
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Ingrid"]
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Maurice"]
+      warmup: true
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Wilbert", "Niels"]
+- date: 2027-03-06
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Jan"]
+- date: 2027-03-09
+  day: Dinsdag
+  trainings:
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Corrine"]
+    - group: "2"
+      training:
+        core: ""
+      trainer: ["Raymond"]
+    - group: "3"
+      training:
+        core: ""
+      trainer: ["Paula"]
+      warmup: true
+    - group: "4"
+      training:
+        core: ""
+      trainer: ["Peter"]
+    - group: "5"
+      training:
+        core: ""
+      trainer: ["Odilia"]
+- date: 2027-03-11
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Ingrid"]
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Peter"]
+      warmup: true
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Martijn", "Jelco"]
+- date: 2027-03-13
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Lies"]
+- date: 2027-03-16
+  day: Dinsdag
+  trainings:
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Corrine"]
+    - group: "2"
+      training:
+        core: ""
+      trainer: ["Jason"]
+    - group: "3"
+      training:
+        core: ""
+      trainer: ["Carina"]
+    - group: "4"
+      training:
+        core: ""
+      trainer: ["Maurice"]
+    - group: "5"
+      training:
+        core: ""
+      trainer: ["Martijn"]
+      warmup: true
+- date: 2027-03-18
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Henry"]
+      warmup: true
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Bram"]
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Sára", "Jelco"]
+- date: 2027-03-20
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Lies"]
+- date: 2027-03-23
+  day: Dinsdag
+  trainings:
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Jan"]
+    - group: "2"
+      training:
+        core: ""
+      trainer: ["Raymond"]
+    - group: "3"
+      training:
+        core: ""
+      trainer: ["Paula"]
+    - group: "4"
+      training:
+        core: ""
+      trainer: ["Niels"]
+      warmup: true
+    - group: "5"
+      training:
+        core: ""
+      trainer: ["Wilbert"]
+- date: 2027-03-25
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Ingrid"]
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Jason"]
+      warmup: true
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Martijn", "Jelco"]
+- date: 2027-03-27
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Coen"]
+- date: 2027-03-30
+  day: Dinsdag
+  trainings:
+    - group: "uit"
+      training:
+        core: "uit-training"
+      trainer: ["Bram"]
+    - group: "1"
+      training:
+        core: ""
+      trainer: ["Corrine"]
+    - group: "2 + 3"
+      training:
+        core: ""
+      trainer: ["Raymond"]
+    - group: "4 + 5"
+      training:
+        core: ""
+      trainer: ["Wilbert"]
+- date: 2027-04-01
+  day: Donderdag
+  trainings:
+    - group: "weg basis"
+      training:
+        core: ""
+      trainer: ["Henry"]
+    - group: "weg plus"
+      training:
+        core: ""
+      trainer: ["Maurice"]
+      warmup: true
+    - group: "baan"
+      training:
+        core: ""
+      trainer: ["Jelco", "Sára"]
+- date: 2027-04-03
+  day: Zaterdag
+  trainings:
+    - group: "hardlopen"
+      trainer: ["Kees"]
+
