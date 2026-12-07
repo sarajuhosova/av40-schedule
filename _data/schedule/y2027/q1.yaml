@@ -27,6 +27,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Coen"]
+    - group: "wandelen"
+      trainer: ["Henry"]
 - date: 2027-01-12
   day: Dinsdag
   trainings:
@@ -72,6 +74,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Jan"]
+    - group: "wandelen"
+      trainer: ["Astrid"]
 - date: 2027-01-19
   day: Dinsdag
   trainings:
@@ -117,6 +121,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Lies"]
+    - group: "wandelen"
+      trainer: ["Henry"]
 - date: 2027-01-26
   day: Dinsdag
   trainings:
@@ -158,6 +164,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Coen"]
+    - group: "wandelen"
+      trainer: ["Quirine"]
 - date: 2027-02-02
   day: Dinsdag
   trainings:
@@ -203,6 +211,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Kees"]
+    - group: "wandelen"
+      trainer: ["Henry"]
 - date: 2027-02-09
   day: Dinsdag
   trainings:
@@ -248,6 +258,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Peter"]
+    - group: "wandelen"
+      trainer: ["Astrid"]
 - date: 2027-02-16
   day: Dinsdag
   trainings:
@@ -293,6 +305,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Lies"]
+    - group: "wandelen"
+      trainer: ["Astrid"]
 - date: 2027-02-23
   day: Dinsdag
   trainings:
@@ -334,6 +348,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Kees"]
+    - group: "wandelen"
+      trainer: ["Quirine"]
 - date: 2027-03-02
   day: Dinsdag
   trainings:
@@ -379,6 +395,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Jan"]
+    - group: "wandelen"
+      trainer: ["Astrid"]
 - date: 2027-03-09
   day: Dinsdag
   trainings:
@@ -424,6 +442,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Lies"]
+    - group: "wandelen"
+      trainer: ["Quirine"]
 - date: 2027-03-16
   day: Dinsdag
   trainings:
@@ -469,6 +489,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Lies"]
+    - group: "wandelen"
+      trainer: ["Henry"]
 - date: 2027-03-23
   day: Dinsdag
   trainings:
@@ -514,6 +536,8 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Coen"]
+    - group: "wandelen"
+      trainer: ["Quirine"]
 - date: 2027-03-30
   day: Dinsdag
   trainings:
@@ -554,4 +578,6 @@
   trainings:
     - group: "hardlopen"
       trainer: ["Kees"]
+    - group: "wandelen"
+      trainer: ["??"]
 
