@@ -641,7 +641,7 @@
       training:
         core: "4x 1600 <tt>95% 10K</tt>"
         break: "P2'"
-      trainer: ["Niels", "Martijn"]
+      trainer: ["Odilia", "Martijn"]
 - date: 2026-12-19
   day: Zaterdag
   trainings:
