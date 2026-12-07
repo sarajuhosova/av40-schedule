@@ -39,6 +39,13 @@
                             {{ training.training.distance }}
                         {% endif %}
                     </td>
+                    <td>
+                        {% if training.description != nil %}
+                            <div class="tooltip"><img src="{{ site.baseurl }}/assets/icons/info.png" style="height: 1em;">
+                                <span class="tooltiptext">{{ training.description }}</span>
+                            </div>
+                        {% endif %}
+                    </td>
                 </tr>
                 {% endfor %}
             </table>

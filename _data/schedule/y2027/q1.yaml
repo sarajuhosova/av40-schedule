@@ -6,6 +6,9 @@
       trainer: ["Sára", "Odilia", "Martijn", "Jelco"]
       training: 
         core: "Nieuwjaarsloop"
+      description: |
+        We gaan om de felbegeerde titel van snelste AV’40 koppel strijden,
+        en luiden we gezamenlijk een nieuw sportief jaar in! 
 - date: 2027-01-07
   day: Donderdag
   trainings:

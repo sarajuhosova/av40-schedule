@@ -14,6 +14,30 @@ h1, h2 {
     color: $blue;
 }
 
+.tooltip {
+    position: relative;
+    cursor: pointer;
+}
+
+.tooltiptext {
+    visibility: hidden; /* Hidden by default */
+
+    width: 12em;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    border-radius: $border-radius;
+
+    position: absolute;
+    left: -12em;
+    z-index: 1; /* Ensure tooltip is displayed above content */
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+}
+
 // --------------------------------------------//
 // NAVIGATION BAR ---------------------------- //
 // --------------------------------------------//
