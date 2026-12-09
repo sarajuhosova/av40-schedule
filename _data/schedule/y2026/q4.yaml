@@ -558,7 +558,7 @@
       training:
         core: "12x 2' <tt>T2-3</tt>"
         break: "P1'"
-      trainer: ["Paula"]
+      trainer: ["René"]
     - group: "3"
       training:
         core: "12x 2' <tt>T3</tt>"
