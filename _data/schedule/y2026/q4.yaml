@@ -620,7 +620,7 @@
     - group: "4 + 5"
       training:
         core: "40' uitloop <tt>T1-2</tt>"
-      trainer: ["Odilia"]
+      trainer: ["Niels"]
       warmup: true
 - date: 2026-12-17
   day: Donderdag
