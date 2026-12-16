@@ -630,7 +630,7 @@
       training:
         core: "2x 18' <tt>T1-2</tt>"
         break: "P2'"
-      trainer: ["Julie"]
+      trainer: ["Henry"]
       warmup: true
     - group: "weg plus"
       training:
