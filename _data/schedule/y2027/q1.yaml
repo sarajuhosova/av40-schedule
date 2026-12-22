@@ -392,7 +392,7 @@
     - group: "baan"
       training:
         core: ""
-      trainer: ["Wilbert", "Niels"]
+      trainer: ["Sára", Wilbert"]
 - date: 2027-03-06
   day: Zaterdag
   trainings:
