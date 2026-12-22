@@ -14,12 +14,14 @@
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "3x 12' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Ingrid"]
       warmup: true
     - group: "weg plus"
       training:
-        core: ""
+        core: "4x 10' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Henry"]
     - group: "baan"
       training:
@@ -40,23 +42,36 @@
   trainings:
     - group: "1"
       training:
-        core: ""
+        core: "7x 5' <tt>T2</tt>"
+        break: "P90\""
       trainer: ["Corrine"]
     - group: "2"
       training:
-        core: ""
+        core: "7x 6' <tt>T2</tt>"
+        break: "P90\""
       trainer: ["Raymond"]
     - group: "3"
       training:
-        core: ""
+        core: "7x 7' <tt>T2</tt>"
+        break: "P90\""
       trainer: ["Maurice"]
     - group: "4"
       training:
-        core: ""
+        core: |
+          7x 1K <tt>afwisselend 90% / 75% 10K</tt> <br>
+          + 7x 50 <tt>strides</tt>
+        break: "geen pauze"
+        description: |
+          Zone 3, met strides om soepelheid te behouden.
       trainer: ["Niels"]
     - group: "5"
       training:
-        core: ""
+        core: |
+          7x 1K <tt>afwisselend 90% / 75% 10K</tt> <br>
+          + 7x 50 <tt>strides</tt>
+        break: "geen pauze"
+        description: |
+          Zone 3, met strides om soepelheid te behouden.
       trainer: ["Odilia"]
       warmup: true
 - date: 2027-01-14
@@ -64,12 +79,14 @@
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "7' + 12' + 17' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Bram"]
       warmup: true
     - group: "weg plus"
       training:
-        core: ""
+        core: "8' + 13' + 18' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Maurice"]
     - group: "baan"
       training:
@@ -90,35 +107,42 @@
   trainings:
     - group: "1"
       training:
-        core: ""
+        core: "4x (3' <tt>T1</tt> + 3' <tt>T2</tt> + 1' <tt>T3</tt>)"
+        break: "SP2'"
       trainer: ["Corrine"]
     - group: "2"
       training:
-        core: ""
+        core: "4x (3' <tt>T1</tt> + 3' <tt>T2</tt> + 2' <tt>T3</tt>)"
+        break: "SP2'"
       trainer: ["Bram"]
     - group: "3"
       training:
-        core: ""
+        core: "4x (3' <tt>T1</tt> + 4' <tt>T2</tt> + 2' <tt>T3</tt>)"
+        break: "SP2'"
       trainer: ["Peter"]
       warmup: true
     - group: "4"
       training:
-        core: ""
+        core: "4x (5x 2') <tt>elke eerste 2' 80% 10K; opbouwen naar 100% 10K</tt>"
+        break: "SP2'"
       trainer: ["Tanno"]
     - group: "5"
       training:
-        core: ""
+        core: "4x (5x 2') <tt>elke eerste 2' 80% 10K; opbouwen naar 100% 10K</tt>"
+        break: "SP2'"
       trainer: ["Wilbert"]
 - date: 2027-01-21
   day: Donderdag
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "22' + 17' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Henry"]
     - group: "weg plus"
       training:
-        core: ""
+        core: "25' + 20' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Raymond"]
       warmup: true
     - group: "baan"
@@ -137,6 +161,7 @@
       trainer: ["Henry"]
 - date: 2027-01-26
   day: Dinsdag
+  description: "uittraining / fartlek"
   trainings:
     - group: "uit"
       training:
@@ -144,15 +169,15 @@
       trainer: ["Maurice", "Paula"]
     - group: "1"
       training:
-        core: ""
+        core: "40' fartlek <tt>variabel</tt>"
       trainer: ["Bram"]
     - group: "2 + 3"
       training:
-        core: ""
+        core: "45' fartlek <tt>variabel</tt>"
       trainer: ["Peter"]
     - group: "4 + 5"
       training:
-        core: ""
+        core: "45' fartlek <tt>variabel</tt>"
       trainer: ["Niels"]
       warmup: true
 - date: 2027-01-28
@@ -160,11 +185,13 @@
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "4x 10' <tt>T1-2</tt>"
+        break: "P90\""
       trainer: ["Henry"]
     - group: "weg plus"
       training:
-        core: ""
+        core: "5x 9' <tt>T1-2</tt>"
+        break: "P90\""
       trainer: ["Raymond"]
       warmup: true
     - group: "baan"
@@ -187,38 +214,46 @@
       trainer: ["Quirine"]
 - date: 2027-02-02
   day: Dinsdag
+  description: oneven piramide
   trainings:
     - group: "1"
       training:
-        core: ""
+        core: "1' + 3' + 5' + 5' + 7' + 5' + 5' + 3' + 1' <tt>T2</tt>"
+        break: "P1'"
       trainer: ["Jan"]
       warmup: true
     - group: "2"
       training:
-        core: ""
+        core: "1' + 3' + 5' + 7' + 7' + 7' + 5' + 3' + 1' <tt>T2</tt>"
+        break: "P1'"
       trainer: ["Corrine"]
     - group: "3"
       training:
-        core: ""
+        core: "1' + 3' + 5' + 7' + 7' + 7' + 5' + 3' + 1' <tt>T2</tt>"
+        break: "P1'"
       trainer: ["Carina"]
     - group: "4"
       training:
-        core: ""
+        core: "1' + 3' + 5' + 7' + 9' + 7' + 5' + 3' + 1' <tt>95% 10K</tt>"
+        break: "P1'"
       trainer: ["Tanno"]
     - group: "5"
       training:
-        core: ""
+        core: "1' + 3' + 5' + 7' + 9' + 7' + 5' + 3' + 1' <tt>95% 10K</tt>"
+        break: "P1'"
       trainer: ["Niels"]
 - date: 2027-02-04
   day: Donderdag
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "20' aan één stuk <tt>T1-2</tt>; <br> zelfde weg terug in minder dan 20'"
+        break: "P2'"
       trainer: ["Ingrid"]
     - group: "weg plus"
       training:
-        core: ""
+        core: "22' aan één stuk <tt>T1-2</tt>; <br> zelfde weg terug in minder dan 22'"
+        break: "P2'"
       trainer: ["Henry"]
       warmup: true
     - group: "baan"
@@ -239,38 +274,46 @@
       trainer: ["Henry"]
 - date: 2027-02-09
   day: Dinsdag
+  description: reverse fibonacci
   trainings:
     - group: "1"
       training:
-        core: ""
+        core: "8' + 5' + 5' + 3' + 2' + 1' + 1' <tt>T2</tt>"
+        break: "1'"
       trainer: ["Jan"]
     - group: "2"
       training:
-        core: ""
+        core: "8' + 8' + 5' + 3' + 2' + 1' + 1' <tt>T2</tt>"
+        break: "1'"
       trainer: ["Jason"]
       warmup: true
     - group: "3"
       training:
-        core: ""
+        core: "8' + 8' + 5' + 3' + 2' + 1' + 1' <tt>T2-3</tt>"
+        break: "1'"
       trainer: ["Carina"]
     - group: "4"
       training:
-        core: ""
+        core: "13' <tt>95% 10K</tt> + 8' <tt>97% 10K</tt> <br> + 5' <tt>100% 10K</tt> + 3' <tt>102% 10K</tt> <br> + 2' <tt>105% 10K</tt> + 1' <tt>110% 10K</tt> + 1'  <tt>110% 10K</tt>"
+        break: "1'"
       trainer: ["Sára"]
     - group: "5"
       training:
-        core: ""
+        core: "13' <tt>95% 10K</tt> + 8' <tt>97% 10K</tt> <br> + 5' <tt>100% 10K</tt> + 3' <tt>102% 10K</tt> <br> + 2' <tt>105% 10K</tt> + 1' <tt>110% 10K</tt> + 1'  <tt>110% 10K</tt>"
+        break: "1'"
       trainer: ["Odilia"]
 - date: 2027-02-11
   day: Donderdag
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "13' + 13' + 7' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Ingrid"]
     - group: "weg plus"
       training:
-        core: ""
+        core: "14' + 14' + 7' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Maurice"]
       warmup: true
     - group: "baan"
@@ -293,37 +336,54 @@
   day: Dinsdag
   trainings:
     - group: "1"
-      training:
-        core: ""
+      training: 
+        core: |
+          8' + 7' + 6' + 5' + 4' + 3' + 2' + 1' <br>
+          <tt>tempo bij elk interval iets omhoog (T1 → T4)</tt>
+        break: "P1'"
       trainer: ["Bram"]
     - group: "2"
       training:
-        core: ""
+        core: |
+          8' + 7' + 6' + 5' + 4' + 3' + 2' + 1' <br>
+          <tt>tempo bij elk interval iets omhoog (T1 → T4)</tt>
+        break: "P1'"
       trainer: ["Corrine"]
       warmup: true
     - group: "3"
       training:
-        core: ""
+        core: |
+          8' + 7' + 6' + 5' + 4' + 3' + 2' + 1' <br>
+          <tt>tempo bij elk interval iets omhoog (T1 → T4)</tt>
+        break: "P1'"
       trainer: ["Carina"]
     - group: "4"
       training:
-        core: ""
+        core: |
+          8' + 7' + 6' + 5' + 4' + 3' + 2' + 1' <br>
+          <tt>90% → 105% 5K</tt>
+        break: "P1'"
       trainer: ["Tanno"]
     - group: "5"
       training:
-        core: ""
+        core: |
+          8' + 7' + 6' + 5' + 4' + 3' + 2' + 1' <br>
+          <tt>90% → 105% 5K</tt>
+        break: "P1'"
       trainer: ["Niels"]
 - date: 2027-02-18
   day: Donderdag
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "2x 18' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Ingrid"]
       warmup: true
     - group: "weg plus"
       training:
-        core: ""
+        core: "2x 20' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Raymond"]
     - group: "baan"
       training:
@@ -342,6 +402,7 @@
       trainer: ["Astrid"]
 - date: 2027-02-23
   day: Dinsdag
+  description: "uittraining / fartlek"
   trainings:
     - group: "uit"
       training:
@@ -349,15 +410,15 @@
       trainer: ["Bram", "Maurice"]
     - group: "1"
       training:
-        core: ""
+        core: "40' fartlek <tt>variabel</tt>"
       trainer: ["Jan"]
     - group: "2 + 3"
       training:
-        core: ""
+        core: "45' fartlek <tt>variabel</tt>"
       trainer: ["Corrine"]
     - group: "4 + 5"
       training:
-        core: ""
+        core: "45' fartlek <tt>variabel</tt>"
       trainer: ["Wilbert"]
       warmup: true
 - date: 2027-02-25
@@ -365,12 +426,14 @@
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "23' + 14' + 5' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Bram"]
       warmup: true
     - group: "weg plus"
       training:
-        core: ""
+        core: "25' + 15' + 5' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Raymond"]
     - group: "baan"
       training:
@@ -391,35 +454,42 @@
   trainings:
     - group: "1"
       training:
-        core: ""
+        core: "7x series van 4' <br> <tt>na elke minuut tempo omhoog T1-4</tt>"
+        break: "SP90\""
       trainer: ["Jan"]
     - group: "2"
       training:
-        core: ""
+        core: "8x series van 4' <br> <tt>na elke minuut tempo omhoog T1-4</tt>"
+        break: "SP90\""
       trainer: ["Jason"]
     - group: "3"
       training:
-        core: ""
+        core: "9x series van 4' <br> <tt>na elke minuut tempo omhoog T1-4</tt>"
+        break: "SP90\""
       trainer: ["Carina"]
     - group: "4"
       training:
-        core: ""
+        core: "10x series van 4' <br> <tt>na elke minuut tempo omhoog 85% → 105% 10K</tt>"
+        break: "SP90\""
       trainer: ["Sára"]
       warmup: true
     - group: "5"
       training:
-        core: ""
+        core: "10x series van 4' <br> <tt>na elke minuut tempo omhoog 85% → 105% 10K</tt>"
+        break: "SP90\""
       trainer: ["Odilia"]
 - date: 2027-03-04
   day: Donderdag
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "16' + 9' + 4' + 4' + 1' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Ingrid"]
     - group: "weg plus"
       training:
-        core: ""
+        core: "16' + 9' + 4' + 4' + 1' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Maurice"]
       warmup: true
     - group: "baan"
@@ -443,35 +513,42 @@
   trainings:
     - group: "1"
       training:
-        core: ""
+        core: "4x 7' <tt>T2</tt>"
+        break: "P2'"
       trainer: ["Corrine"]
     - group: "2"
       training:
-        core: ""
+        core: "4x 8' <tt>T2</tt>"
+        break: "P2'"
       trainer: ["Raymond"]
     - group: "3"
       training:
-        core: ""
+        core: "4x 9' <tt>T2</tt>"
+        break: "P2'"
       trainer: ["Paula"]
       warmup: true
     - group: "4"
       training:
-        core: ""
+        core: "4x 10' <tt>95%-100% 10K</tt>"
+        break: "P2'"
       trainer: ["Peter"]
     - group: "5"
       training:
-        core: ""
+        core: "4x 10' <tt>95%-100% 10K</tt>"
+        break: "P2'"
       trainer: ["Odilia"]
 - date: 2027-03-11
   day: Donderdag
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "3x (4' + 8') <tt>T1-2</tt>"
+        break: "P1'; SP2'"
       trainer: ["Ingrid"]
     - group: "weg plus"
       training:
-        core: ""
+        core: "3x (5' + 10') <tt>T1-2</tt>"
+        break: "P1'; SP2'"
       trainer: ["Peter"]
       warmup: true
     - group: "baan"
@@ -494,23 +571,28 @@
   trainings:
     - group: "1"
       training:
-        core: ""
+        core: "4x (3' <tt>T1</tt> + 3' <tt>T2</tt> + 1' <tt>T3</tt>)"
+        break: "SP2'"
       trainer: ["Corrine"]
     - group: "2"
       training:
-        core: ""
+        core: "4x (3' <tt>T1</tt> + 3' <tt>T2</tt> + 2' <tt>T3</tt>)"
+        break: "SP2'"
       trainer: ["Jason"]
     - group: "3"
       training:
-        core: ""
+        core: "4x (3' <tt>T1</tt> + 4' <tt>T2</tt> + 2' <tt>T3</tt>)"
+        break: "SP2'"
       trainer: ["Carina"]
     - group: "4"
       training:
-        core: ""
+        core: "4x (5x 2') <tt>elke eerste 2' 80% 10K; opbouwen naar 100% 10K</tt>"
+        break: "SP2'"
       trainer: ["Maurice"]
     - group: "5"
       training:
-        core: ""
+        core: "4x (5x 2') <tt>elke eerste 2' 80% 10K; opbouwen naar 100% 10K</tt>"
+        break: "SP2'"
       trainer: ["Martijn"]
       warmup: true
 - date: 2027-03-18
@@ -518,12 +600,14 @@
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "5' + 6' + 7' + 8' + 7' + 6' <tt>T1-2</tt>"
+        break: "1'"
       trainer: ["Henry"]
       warmup: true
     - group: "weg plus"
       training:
-        core: ""
+        core: "5' + 6' + 7' + 8' + 7' + 6' + 5' <tt>T1-2</tt>"
+        break: "1'"
       trainer: ["Bram"]
     - group: "baan"
       training:
@@ -542,38 +626,46 @@
       trainer: ["Henry"]
 - date: 2027-03-23
   day: Dinsdag
+  description: "modulatieloop"
   trainings:
     - group: "1"
       training:
-        core: ""
+        core: "5 x (4' <tt>T1</tt> + 3' <tt>T3</tt>)"
+        break: "SP2'"
       trainer: ["Jan"]
     - group: "2"
       training:
-        core: ""
+        core: "5 x (4' <tt>T1</tt> + 4' <tt>T3</tt>)"
+        break: "SP2'"
       trainer: ["Raymond"]
     - group: "3"
       training:
-        core: ""
+        core: "5 x (5' <tt>T1</tt> + 4' <tt>T3</tt>)"
+        break: "SP2'"
       trainer: ["Paula"]
     - group: "4"
       training:
-        core: ""
+        core: "5 x (5' <tt>80% 10K</tt> + 5' <tt>100% 10K</tt>)"
+        break: "SP2'"
       trainer: ["Niels"]
       warmup: true
     - group: "5"
       training:
-        core: ""
+        core: "5 x (5' <tt>80% 10K</tt> + 5' <tt>100% 10K</tt>)"
+        break: "SP2'"
       trainer: ["Wilbert"]
 - date: 2027-03-25
   day: Donderdag
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "13' + 11' + 9' + 7' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Ingrid"]
     - group: "weg plus"
       training:
-        core: ""
+        core: "14' + 12' + 10' + 8' <tt>T1-2</tt>"
+        break: "P2'"
       trainer: ["Jason"]
       warmup: true
     - group: "baan"
@@ -593,6 +685,7 @@
       trainer: ["Quirine"]
 - date: 2027-03-30
   day: Dinsdag
+  description: "uittraining / fartlek"
   trainings:
     - group: "uit"
       training:
@@ -600,26 +693,26 @@
       trainer: ["Bram"]
     - group: "1"
       training:
-        core: ""
+        core: "40' fartlek <tt>variabel</tt>"
       trainer: ["Corrine"]
     - group: "2 + 3"
       training:
-        core: ""
+        core: "45' fartlek <tt>variabel</tt>"
       trainer: ["Raymond"]
     - group: "4 + 5"
       training:
-        core: ""
+        core: "45' fartlek <tt>variabel</tt>"
       trainer: ["Wilbert"]
 - date: 2027-04-01
   day: Donderdag
   trainings:
     - group: "weg basis"
       training:
-        core: ""
+        core: "40' duurloop"
       trainer: ["Henry"]
     - group: "weg plus"
       training:
-        core: ""
+        core: "45' duurloop"
       trainer: ["Maurice"]
       warmup: true
     - group: "baan"
