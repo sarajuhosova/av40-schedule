@@ -6,9 +6,9 @@
       trainer: ["Sára", "Odilia", "Martijn", "Jelco"]
       training: 
         core: "Nieuwjaarsloop"
-      description: |
-        We gaan om de felbegeerde titel van snelste AV’40 koppel strijden,
-        en luiden we gezamenlijk een nieuw sportief jaar in! 
+        description: |
+          We gaan om de felbegeerde titel van snelste AV’40 koppel strijden,
+          en luiden we gezamenlijk een nieuw sportief jaar in! 
 - date: 2027-01-07
   day: Donderdag
   trainings:
@@ -23,7 +23,10 @@
       trainer: ["Henry"]
     - group: "baan"
       training:
-        core: ""
+        core: "2000 <tt>90% 10K</tt> + 1600 <tt>90% 10K</tt> <br> + (800 <tt>90% 10K</tt> + 400 <tt>100% 5K</tt>) <br> + (400 <tt>90% 10K</tt> + 400 <tt>100% 5K</tt>) + 400 <tt>100% 5K</tt>"
+        break: "SP2'"
+        description: |
+          Na een harde nieuwjaarsloop pakken we hoofdzakelijk zone 3/4, met een korte versnelling aan het einde van elk interval
       trainer: ["Jelco", "Wilbert"]
 - date: 2027-01-09
   day: Zaterdag
@@ -70,7 +73,10 @@
       trainer: ["Maurice"]
     - group: "baan"
       training:
-        core: ""
+        core: "10x (400 <tt>90% 5K</tt>+ 200 <tt>100% 5K</tt>)"
+        break: "SP2'"
+        description: |
+          Dinsdag was rustig, vandaag zone 4/5
       trainer: ["Jelco", "Klaas"]
 - date: 2027-01-16
   day: Zaterdag
@@ -117,7 +123,10 @@
       warmup: true
     - group: "baan"
       training:
-        core: ""
+        core: "4x 1600 <tt>100% 10K</tt>"
+        break: "P2'"
+        description: |
+          Het hoeft niet harder, we zitten mooi rond TH tempo.
       trainer: ["Jelco", "Sára"]
 - date: 2027-01-23
   day: Zaterdag
@@ -160,7 +169,14 @@
       warmup: true
     - group: "baan"
       training:
-        core: ""
+        core: "20-25x 200"
+        break: "looptijd"
+        description: |
+          Afhankelijk van looptempo 20 tot 25 stuks.
+          Dit is mentaal een pittige training, laat de lopers in ieder geval de eerste 15 reps in tempogroepen lopen.
+          De training mag heftig zijn, het gevoel dat we zoeken is bij de laatste 5 "pfff nog 5, maar oke, lets go!"
+          Ik verwacht voor de meeste lopers een tempo > 110% 5k, maar laat de lopers dit de eerste keer ook even uitzoeken.
+          Het tempo kunnen we een volgende keer beter specificeren
       trainer: ["Jelco", "Jason"]
 - date: 2027-01-30
   day: Zaterdag
@@ -207,7 +223,12 @@
       warmup: true
     - group: "baan"
       training:
-        core: ""
+      training:
+        core: "6x 1000 <tt>tempowissel 95% / 105% 10K</tt>"
+        break: "P90\""
+        description: |
+          De pauze is 90", dat is flink doorwandelen.
+          De bedoeling van de pauze is om de druk van de benen te halen, maar dat de hartslag niet te ver zakt.
       trainer: ["Martijn", "Klaas"]
 - date: 2027-02-06
   day: Zaterdag
@@ -254,7 +275,12 @@
       warmup: true
     - group: "baan"
       training:
-        core: ""
+        core: "2x (6x 400)"
+        break: "P1'; SP2'"
+        description: |
+          We werken flink aan de Vo2Max, het mag best hard.
+          Vermoeide loper?
+          Dan gewoon iets rustiger lopen.
       trainer: ["Jelco", "Martijn"]
 - date: 2027-02-13
   day: Zaterdag
@@ -301,7 +327,11 @@
       trainer: ["Raymond"]
     - group: "baan"
       training:
-        core: ""
+        core: "800 + 1000 + 1200 + 1000 + 800 <tt>95%-100% 10K</tt> <br> + \"toetje\" 5x 80 strides"
+        break: "P2' <br> (toetje P=80)"
+        description: |
+          Lange tempo's die niet hard hoeven, maar wel rond TH zitten.
+          80m strides = het rechte stuk van de steigerung, of vanaf 80m tot de finishlijn.
       trainer: ["Martijn", "Jason"]
 - date: 2027-02-20
   day: Zaterdag
@@ -344,7 +374,10 @@
       trainer: ["Raymond"]
     - group: "baan"
       training:
-        core: ""
+        core: "10x (400 <tt>90%-95% 10K</tt>+ 200 <tt>105%-110% 5K</tt>)"
+        break: "SP2'"
+        description: |
+          De trainingsprikkel zit hm in de 200m, de 400m is onderdeel van de rust en hoeft dus niet heel uitdagend te zijn, maar je loopt wel redelijk door. 
       trainer: ["Martijn", "Klaas"]
 - date: 2027-02-27
   day: Zaterdag
@@ -391,8 +424,13 @@
       warmup: true
     - group: "baan"
       training:
-        core: ""
-      trainer: ["Sára", Wilbert"]
+        core: "6-8x 800 <tt>100% 5K</tt>"
+        break: "P2'"
+        description: |
+          Dit is best een pittige training, maar dat mag ook.
+          Houd het tempo constant en de techniek goed.
+          CPC? Dan wedstrijdtempo lopen.
+      trainer: ["Sára", "Wilbert"]
 - date: 2027-03-06
   day: Zaterdag
   trainings:
@@ -438,7 +476,11 @@
       warmup: true
     - group: "baan"
       training:
-        core: ""
+        core: "8-12x 400 <tt>100%-105% 5K</tt> <br> CPC? Zie info."
+        break: "90\""
+        description: |
+          Wedstrijdlopers lopen 6x400m wedstrijdtempo van zondag en daarna uitlopen.
+          Overige lopers mogen flink hard werken.
       trainer: ["Jelco", "Martijn"]
 - date: 2027-03-13
   day: Zaterdag
@@ -485,7 +527,11 @@
       trainer: ["Bram"]
     - group: "baan"
       training:
-        core: ""
+        core: "2000 <tt>95% 10K</tt> + 1600 <tt>95% 10K</tt> <br> + 1200 <tt>100% 10K</tt> + 800 <tt>100% 10K</tt> <br> + 400 <tt>105% 10K</tt>"
+        break: "2'"
+        description: |
+          Echt rustig starten!
+          De bedoeling is zone 3/4 goed aan te pakken, en te leren om te versnellen (of positief te eindigen) ná een langere inspanning.
       trainer: ["Jelco", "Sára"]
 - date: 2027-03-20
   day: Zaterdag
@@ -532,7 +578,11 @@
       warmup: true
     - group: "baan"
       training:
-        core: ""
+        core: "3x (800  + 200 + 600) <tt>95%-100% 10K</tt> <br> Laatste 200 flink versnellen"
+        break: "P1'; SP2'"
+        description: |
+          De basis van de training hoeft niet heel uitdagend te zijn, maar is ook niet langzaam.
+          De clue zit hm in de 200m van elke herhaling die echt even versneld wordt.
       trainer: ["Jelco", "Martijn"]
 - date: 2027-03-27
   day: Zaterdag
@@ -574,7 +624,11 @@
       warmup: true
     - group: "baan"
       training:
-        core: ""
+        core: "4x (1200 <tt>95% 10K</tt> + 400 <tt>100% 10K</tt>)"
+        break: "SP2'"
+        description: |
+          Dit is echt een duurtraining voor een 10km.
+          Bij goede vorm mag de basis ook 100% 10k tempo en naar 105% versnellen.
       trainer: ["Jelco", "Sára"]
 - date: 2027-04-03
   day: Zaterdag
