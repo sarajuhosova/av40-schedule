@@ -670,7 +670,7 @@
       warmup: true
     - group: "baan"
       training:
-        core: "3x (800  + 200 + 600) <tt>95%-100% 10K</tt> <br> Laatste 200 flink versnellen"
+        core: "3x (800  + 200 + 600) <tt>95%-100% 10K</tt> <br> Elke laatste 200 flink versnellen"
         break: "P1'; SP2'"
         description: |
           De basis van de training hoeft niet heel uitdagend te zijn, maar is ook niet langzaam.
