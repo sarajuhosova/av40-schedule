@@ -118,7 +118,7 @@
     - group: "baan"
       training:
         core: ""
-      trainer: ["Sára", "Jelco"]
+      trainer: ["Jelco", "Sára"]
 - date: 2027-01-23
   day: Zaterdag
   trainings:
@@ -161,7 +161,7 @@
     - group: "baan"
       training:
         core: ""
-      trainer: ["Jason", "Jelco"]
+      trainer: ["Jelco", "Jason"]
 - date: 2027-01-30
   day: Zaterdag
   trainings:
@@ -208,7 +208,7 @@
     - group: "baan"
       training:
         core: ""
-      trainer: ["Klaas", "Martijn"]
+      trainer: ["Martijn", "Klaas"]
 - date: 2027-02-06
   day: Zaterdag
   trainings:
@@ -302,7 +302,7 @@
     - group: "baan"
       training:
         core: ""
-      trainer: ["Jason", "Martijn"]
+      trainer: ["Martijn", "Jason"]
 - date: 2027-02-20
   day: Zaterdag
   trainings:
@@ -345,7 +345,7 @@
     - group: "baan"
       training:
         core: ""
-      trainer: ["Klaas", "Martijn"]
+      trainer: ["Martijn", "Klaas"]
 - date: 2027-02-27
   day: Zaterdag
   trainings:
@@ -439,7 +439,7 @@
     - group: "baan"
       training:
         core: ""
-      trainer: ["Martijn", "Jelco"]
+      trainer: ["Jelco", "Martijn"]
 - date: 2027-03-13
   day: Zaterdag
   trainings:
@@ -486,7 +486,7 @@
     - group: "baan"
       training:
         core: ""
-      trainer: ["Sára", "Jelco"]
+      trainer: ["Jelco", "Sára"]
 - date: 2027-03-20
   day: Zaterdag
   trainings:
@@ -533,7 +533,7 @@
     - group: "baan"
       training:
         core: ""
-      trainer: ["Martijn", "Jelco"]
+      trainer: ["Jelco", "Martijn"]
 - date: 2027-03-27
   day: Zaterdag
   trainings:
