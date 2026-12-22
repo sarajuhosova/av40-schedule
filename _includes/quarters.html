@@ -1,0 +1,5 @@
+<div class="buttons">
+    {% for quarter in include.quarters %}
+        <a href="{{ site.baseurl }}/{{ quarter.year }}/q{{ quarter.quarter }}.html">{{ quarter.year }} Q{{ quarter.quarter }} →</a>
+    {% endfor %}
+</div>

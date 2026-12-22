@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: overview
 title: Trainerskalender
 ---
 

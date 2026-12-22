@@ -8,9 +8,24 @@ body {
     padding: 2em;
     width: 95%;
     margin: 0 auto;
+
+    // https://fonts.google.com/specimen/M+PLUS+Rounded+1c
+    font-family: "M PLUS Rounded 1c", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.home {
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
 }
 
 h1, h2 {
+    color: $blue;
+}
+
+h1 a:visited {
     color: $blue;
 }
 
@@ -38,9 +53,36 @@ h1, h2 {
   visibility: visible;
 }
 
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid $blue;
+}
+
+th {
+    background-color: $blue;
+    color: white;
+    padding: 0.5em;
+    text-align: left;
+}
+
+td {
+    padding: 0 0.5em;
+}
+
 // --------------------------------------------//
 // NAVIGATION BAR ---------------------------- //
 // --------------------------------------------//
+
+.buttons {
+    display: grid;
+    justify-content: space-between;
+    grid-template-columns: 1fr;
+}
+
+.two-column {
+    grid-template-columns: 1fr 1fr;
+}
 
 .navigation {
     display: grid;
@@ -50,7 +92,8 @@ h1, h2 {
 
 .navigation .button,
 .navigation .prev,
-.navigation .next {
+.navigation .next,
+.buttons a {
     margin: .5em 1em .5em 1em;
     padding: .5em 1em;
     text-decoration: none;
@@ -61,7 +104,8 @@ h1, h2 {
     border-width: 2px;
 }
 
-.navigation a {
+.navigation a,
+.buttons a {
     color: $blue;
     border-color: $blue;
 }
@@ -71,7 +115,8 @@ h1, h2 {
     border-color: white;
 }
 
-.navigation a:hover {
+.navigation a:hover,
+.buttons a:hover {
     background-color: $blue;
     color: white;
 }

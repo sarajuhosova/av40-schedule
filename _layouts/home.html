@@ -4,12 +4,20 @@
     {% include head.html %}
   </head>
   <body>
-    <div class="navigation">
-      <a class="prev" href="{{ site.baseurl }}/">Naar het schema</a>
-    </div>
-    <h1>AV'40 {{ page.title }}</h1>
-    <div class="content">
+    <div class="content home">
+      <h1>{{ page.title }}</h1>
+      {%- assign today = 'now' | date: "%Y-%m-%d" %}
+      {% assign quarters = site.data.schedule.index %}
+      {% assign upcoming = quarters | where_exp: "item", "item.end >= today" %}
+      {% include quarters.html quarters=upcoming %}
+      <div class="buttons two-column">
+          <a class="button" href="{{ site.baseurl }}/trainers">Naar de trainerskalender</a>
+          <a class="button" href="{{ site.baseurl }}/paces">Naar het tempo-overzicht</a>
+      </div>
       {{ content }}
+      <h2>Oude schemas</h2>
+      {% assign reversed = quarters | reverse %}
+      {% include quarters.html quarters=reversed %}
     </div>
   </body>
 </html>
